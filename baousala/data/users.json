@@ -1,0 +1,17 @@
+{
+ "z.khaldoune@aui.ma": {
+  "name": "Zouhair Khaldoune",
+  "student_id": "191606",
+  "salt": "7b4dfdda1765bfbd6879394133ec4749",
+  "hash": "836cad4ff7ddb6b94076c457bdd4f5b098b53a48ea1eded3c5cd6985eb13c9a0",
+  "agreed_terms": "2026-11-28T01:24:43+00:00"
+ },
+ "test.student@aui.ma": {
+  "name": "Test Student",
+  "student_id": "999001",
+  "agreed_terms": "2026-11-28T12:20:40+00:00",
+  "salt": "c5d97af26a1568f275548f540d55672f",
+  "hash": "2339ea9a7d8b2dca83244c16648eadcb9da1a046d534910e4ddf726b9d4aa580",
+  "password_changed": "2026-11-28T12:20:41+00:00"
+ }
+}

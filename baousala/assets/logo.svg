@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
+  <!-- Baousala logo: a simple compass + the name -->
+  <circle cx="32" cy="32" r="27" fill="#201747"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#F7C668" stroke-width="2"/>
+  <polygon points="32,12 38,32 32,52 26,32" fill="#F7C668"/>
+  <polygon points="32,12 38,32 26,32" fill="#FFFFFF"/>
+  <circle cx="32" cy="32" r="3.5" fill="#201747" stroke="#F7C668" stroke-width="1.5"/>
+  <text x="70" y="41" font-family="Georgia, 'Source Serif 4', serif" font-size="28" font-weight="700" fill="#201747">Baousala</text>
+</svg>
